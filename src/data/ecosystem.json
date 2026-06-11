@@ -1,0 +1,264 @@
+[
+  {
+    "slug": "smart-rfid-tags",
+    "title": "Smart RFID Tags",
+    "category": "Hardware",
+    "badge": "Hardware",
+    "image": "/images/ecosystem/smart-rfid-tags.png",
+    "tagline": "Every piece of jewellery, uniquely identified and instantly traceable.",
+    "heroDesc": "Ultra-thin, durable RFID tags engineered specifically for jewellery — withstand display environments, survive cleaning, and encode everything you need in a form factor that won't affect the piece.",
+    "overview": "Smart RFID Tags are the foundation of the entire ecosystem. Each tag stores a unique item ID that links to your full inventory record — weight, purity, price, location, and history. Applied once at intake, the tag travels with the piece through display, audit, sale, and return without ever needing to be re-scanned manually.",
+    "highlights": [
+      {
+        "heading": "Jewellery-Grade Form Factor",
+        "detail": "Tags are designed for rings, chains, bangles, and earrings — thin enough to attach without affecting presentation or fit."
+      },
+      {
+        "heading": "Durable in Display Conditions",
+        "detail": "Resistant to humidity, cleaning fluids, and constant handling — rated for long-term use in showroom environments."
+      },
+      {
+        "heading": "One-Time Encoding",
+        "detail": "Tag is encoded once at intake and stays valid for the item's entire lifecycle — no re-tagging needed after repairs or returns."
+      },
+      {
+        "heading": "Instant Item Lookup",
+        "detail": "Any RFID reader or handheld scanner pulls up the full item record in under a second — no barcode line-of-sight required."
+      }
+    ],
+    "specs": [
+      { "label": "Read Range", "value": "Up to 1.5m" },
+      { "label": "Form Factor", "value": "Ultra-thin label / loop tag" },
+      { "label": "Encoding Time", "value": "< 3 seconds per tag" },
+      { "label": "Compatibility", "value": "All major RFID readers" }
+    ],
+    "useCases": [
+      "Tagging new stock at goods receipt",
+      "Identifying items during display audits",
+      "Tracing a specific piece through the store floor",
+      "Re-tagging returned or repaired jewellery"
+    ],
+    "stats": [
+      { "value": "< 3s", "label": "Encoding time per tag" },
+      { "value": "99.9%", "label": "Read accuracy" },
+      { "value": "1", "label": "Tag lasts the item's lifetime" }
+    ],
+    "relatedSlugs": ["long-range-scanners", "jewellery-erp-suite"],
+    "seo": {
+      "metaTitle": "Smart RFID Tags for Jewellery Inventory | YourBrand",
+      "metaDescription": "Jewellery-grade RFID tags built for showroom environments. Ultra-thin, durable, and encoded once — tracing every piece from intake to sale.",
+      "keywords": ["jewellery RFID tags", "smart RFID labels jewellery", "inventory RFID tags retail"]
+    }
+  },
+  {
+    "slug": "long-range-scanners",
+    "title": "Long-Range Scanners",
+    "category": "Hardware",
+    "badge": "Hardware",
+    "image": "/images/ecosystem/long-range-scanners.png",
+    "tagline": "Read an entire showcase without opening it.",
+    "heroDesc": "Fixed and handheld RFID scanners that read hundreds of tags simultaneously — through glass, packaging, and display trays — giving you real-time stock awareness without touching a single item.",
+    "overview": "Long-Range Scanners work with Smart RFID Tags to give your team instant inventory counts without manual scanning. Fixed scanners mounted at entry/exit points log every item movement automatically. Handheld scanners let staff do a full tray or showcase audit in seconds. Together they eliminate the gap between physical stock and system records.",
+    "highlights": [
+      {
+        "heading": "Simultaneous Multi-Tag Reading",
+        "detail": "Read up to 1,000 tags per second — audit a full showcase in the time it takes to walk past it."
+      },
+      {
+        "heading": "Fixed & Handheld Options",
+        "detail": "Deploy fixed readers at entry points for automatic movement logging, or equip staff with handhelds for targeted audits."
+      },
+      {
+        "heading": "Through-Material Reading",
+        "detail": "Reads through glass display cases, velvet trays, and packaging — no need to remove items from displays."
+      },
+      {
+        "heading": "Plug-and-Play Integration",
+        "detail": "Connect to the ERP Suite instantly — no custom drivers, no configuration. Detected and ready in minutes."
+      }
+    ],
+    "specs": [
+      { "label": "Read Speed", "value": "Up to 1,000 tags/sec" },
+      { "label": "Read Range", "value": "Up to 10m (fixed), 1.5m (handheld)" },
+      { "label": "Connectivity", "value": "USB, Ethernet, Wi-Fi" },
+      { "label": "Compatible Brands", "value": "Zebra, Impinj, Honeywell, Alien" }
+    ],
+    "useCases": [
+      "Automated entry/exit stock logging",
+      "Display tray audits without removing items",
+      "End-of-day stock reconciliation",
+      "Loss prevention monitoring at store exits"
+    ],
+    "stats": [
+      { "value": "1000+", "label": "Tags read per second" },
+      { "value": "10m", "label": "Fixed reader range" },
+      { "value": "Zero", "label": "Manual item handling needed" }
+    ],
+    "relatedSlugs": ["smart-rfid-tags", "jewellery-erp-suite"],
+    "seo": {
+      "metaTitle": "Long-Range RFID Scanners for Jewellery Stores | YourBrand",
+      "metaDescription": "Fixed and handheld RFID scanners reading 1,000+ tags per second through glass and packaging. Plug-and-play with the Jewellery ERP Suite.",
+      "keywords": ["RFID scanners jewellery", "long range RFID reader retail", "handheld RFID scanner jewellery"]
+    }
+  },
+  {
+    "slug": "pos-machine",
+    "title": "POS Machine",
+    "category": "Hardware",
+    "badge": "Hardware",
+    "image": "/images/ecosystem/pos-machine.png",
+    "tagline": "Billing that keeps up with your busiest days.",
+    "heroDesc": "A purpose-built Point of Sale terminal for jewellery retail — fast GST billing, RFID or barcode item lookup, payment integration, and receipt printing in one compact unit.",
+    "overview": "The POS Machine is the customer-facing end of the ecosystem — where a sale is completed in seconds, the inventory record is updated instantly, and a GST-compliant invoice is printed or sent digitally. Built for jewellery counters, it handles complex items like multi-metal pieces, making charges, and stone values without extra steps.",
+    "highlights": [
+      {
+        "heading": "RFID & Barcode at the Counter",
+        "detail": "Tap an RFID tag or scan a barcode — item details, price, and tax populate the bill automatically."
+      },
+      {
+        "heading": "GST-Compliant Invoicing",
+        "detail": "Handles making charges, stone value, metal rate, and IGST/CGST/SGST splits on every invoice — correctly, every time."
+      },
+      {
+        "heading": "Multiple Payment Modes",
+        "detail": "Cash, card, UPI, and split payments — all recorded and reconciled in the ERP without manual entry."
+      },
+      {
+        "heading": "Instant Inventory Deduction",
+        "detail": "The moment a sale is confirmed, the item is marked sold in the ERP and removed from active stock — no sync delay."
+      }
+    ],
+    "specs": [
+      { "label": "Display", "value": "15.6\" touch screen" },
+      { "label": "Printer", "value": "Built-in thermal receipt printer" },
+      { "label": "Connectivity", "value": "Wi-Fi, Ethernet, USB" },
+      { "label": "Payment Integration", "value": "Card, UPI, cash" }
+    ],
+    "useCases": [
+      "Retail billing counter in jewellery showrooms",
+      "High-volume sale days (Dhanteras, wedding season)",
+      "Processing exchanges and returns at the counter",
+      "Generating digital invoices for outstation customers"
+    ],
+    "stats": [
+      { "value": "< 30s", "label": "Average billing time per item" },
+      { "value": "100%", "label": "GST-compliant invoices" },
+      { "value": "Instant", "label": "Inventory update on sale" }
+    ],
+    "relatedSlugs": ["jewellery-erp-suite", "smart-rfid-tags"],
+    "seo": {
+      "metaTitle": "Jewellery POS Machine with RFID & GST Billing | YourBrand",
+      "metaDescription": "Purpose-built POS terminal for jewellery retail — RFID item lookup, GST-compliant invoicing, UPI/card payments, and instant inventory sync.",
+      "keywords": ["jewellery POS machine", "jewellery billing terminal", "RFID POS jewellery retail"]
+    }
+  },
+  {
+    "slug": "jewellery-erp-suite",
+    "title": "Jewellery ERP Suite",
+    "category": "Software",
+    "badge": "Software",
+    "tagline": "The brain of your entire jewellery operation.",
+    "heroDesc": "A complete ERP built exclusively for jewellery businesses — connecting inventory, billing, manufacturing, HR, and analytics into a single system that runs your entire operation.",
+    "overview": "The Jewellery ERP Suite is the central software layer that connects every part of the ecosystem. It receives data from RFID tags and scanners, drives the POS machine, syncs with the mobile app, and surfaces everything through dashboards and reports. Whether you run a single store, a manufacturing unit, or a chain — the ERP is where all your data lives and every decision gets made.",
+    "highlights": [
+      {
+        "heading": "Inventory & RFID Management",
+        "detail": "Full item master, tag lifecycle management, real-time stock levels, and location tracking across all branches."
+      },
+      {
+        "heading": "Billing, GST & Accounts",
+        "detail": "POS billing, purchase orders, accounts payable/receivable, and GST filing reports — all in one module."
+      },
+      {
+        "heading": "Manufacturing & Job Work",
+        "detail": "Karigar job cards, raw material issue and receipt, stage-wise production tracking, and wastage reports."
+      },
+      {
+        "heading": "HR & Payroll",
+        "detail": "Staff records, attendance, role-based access control, performance tracking, and automated payroll calculation."
+      },
+      {
+        "heading": "Reports & Analytics",
+        "detail": "Live dashboards, scheduled reports, branch comparisons, stock velocity, and sales trend analysis."
+      },
+      {
+        "heading": "Multi-Branch Control",
+        "detail": "Centralized head office view with branch-level drilldowns, inter-branch transfers, and consolidated P&L."
+      }
+    ],
+    "specs": [
+      { "label": "Deployment", "value": "Cloud & on-premise" },
+      { "label": "Access", "value": "Web browser, Windows app" },
+      { "label": "Integrations", "value": "Tally, GST portal, payment gateways" },
+      { "label": "Data Security", "value": "Role-based access, audit logs" }
+    ],
+    "useCases": [
+      "Single-store jewellers wanting to replace manual records",
+      "Manufacturers needing production and inventory in one system",
+      "Chains requiring centralized oversight across branches",
+      "Businesses needing GST-ready accounting built in"
+    ],
+    "stats": [
+      { "value": "6+", "label": "Integrated modules" },
+      { "value": "Real-time", "label": "Data across all touchpoints" },
+      { "value": "100%", "label": "GST & compliance ready" }
+    ],
+    "relatedSlugs": ["pos-machine", "mobile-inventory-app", "smart-rfid-tags"],
+    "seo": {
+      "metaTitle": "Jewellery ERP Software Suite — Inventory, Billing & Manufacturing | YourBrand",
+      "metaDescription": "Complete ERP for jewellery businesses — RFID inventory, GST billing, karigar job cards, multi-branch control, and live analytics in one system.",
+      "keywords": ["jewellery ERP software", "jewellery management system", "jewellery inventory billing ERP"]
+    }
+  },
+  {
+    "slug": "mobile-inventory-app",
+    "title": "Mobile Inventory App",
+    "category": "iOS & Android",
+    "badge": "iOS & Android",
+    "image": "/images/ecosystem/mobile-inventory-app.png",
+    "tagline": "Your entire stock, visible from your pocket.",
+    "heroDesc": "A native mobile app for iOS and Android that gives store owners, managers, and field staff full inventory visibility and key actions — anywhere, any time.",
+    "overview": "The Mobile Inventory App extends the ERP Suite to wherever your team is. Owners can check live stock and sales from home. Managers can approve transfers from the road. Field staff can do quick audits with their phone's NFC or a paired handheld scanner. Everything syncs instantly with the central ERP — no manual updates, no stale data.",
+    "highlights": [
+      {
+        "heading": "Live Stock & Sales Dashboard",
+        "detail": "See current stock levels, today's sales, and pending alerts from your phone — updated in real time from the ERP."
+      },
+      {
+        "heading": "Mobile RFID Scanning",
+        "detail": "Pair with a Bluetooth RFID reader or use NFC-enabled devices to scan items and update records from the shop floor."
+      },
+      {
+        "heading": "Transfer Approvals on the Go",
+        "detail": "Approve or reject inter-branch stock transfer requests with one tap — no need to be at a desktop."
+      },
+      {
+        "heading": "Low Stock & Audit Alerts",
+        "detail": "Push notifications for low stock thresholds, missed scan alerts, and daily summary reports — delivered to your phone."
+      }
+    ],
+    "specs": [
+      { "label": "Platforms", "value": "iOS 14+ and Android 9+" },
+      { "label": "Sync", "value": "Real-time with ERP Suite" },
+      { "label": "Offline Mode", "value": "View last-synced data without internet" },
+      { "label": "Scanner Support", "value": "Bluetooth RFID, NFC, device camera" }
+    ],
+    "useCases": [
+      "Owners monitoring sales and stock remotely",
+      "Managers approving stock transfers from other locations",
+      "Staff conducting quick spot audits on the shop floor",
+      "Supervisors receiving daily summary push notifications"
+    ],
+    "stats": [
+      { "value": "iOS + Android", "label": "Native apps" },
+      { "value": "Real-time", "label": "Sync with ERP" },
+      { "value": "Offline", "label": "Mode for no-internet situations" }
+    ],
+    "relatedSlugs": ["jewellery-erp-suite", "long-range-scanners"],
+    "seo": {
+      "metaTitle": "Mobile Jewellery Inventory App for iOS & Android | YourBrand",
+      "metaDescription": "Live stock visibility, mobile RFID scanning, transfer approvals, and push alerts — the Mobile Inventory App connects your team to your ERP from anywhere.",
+      "keywords": ["jewellery inventory mobile app", "mobile stock management jewellery", "RFID inventory app iOS Android"]
+    }
+  }
+]

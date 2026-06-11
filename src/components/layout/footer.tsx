@@ -51,10 +51,16 @@ export function Footer() {
           <div>
             <h4 className="font-heading font-bold text-foreground mb-6">Solutions</h4>
             <ul className="space-y-4">
-              {["Retail Stores", "Wholesale Distributors", "Manufacturers", "Multi-branch Chains", "Custom ERP"].map((link) => (
-                <li key={link}>
-                  <Link href="#" className="text-muted-foreground hover:text-primary transition-colors text-sm">
-                    {link}
+              {[
+                { label: "Retail Stores", slug: "retail-stores" },
+                { label: "Wholesale Distributors", slug: "wholesale-distributors" },
+                { label: "Manufacturers", slug: "manufacturers" },
+                { label: "Multi-branch Chains", slug: "multi-branch-chains" },
+                { label: "Custom ERP", slug: "custom-erp" },
+              ].map((link) => (
+                <li key={link.slug}>
+                  <Link href={`/solutions/${link.slug}`} className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    {link.label}
                   </Link>
                 </li>
               ))}

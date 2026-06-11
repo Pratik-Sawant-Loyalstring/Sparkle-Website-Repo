@@ -8,12 +8,12 @@ import { ThemeToggle } from "../ui/theme-toggle";
 import Link from "next/link";
 
 const navLinks = [
-  { name: "Features", href: "#features" },
-  { name: "Products", href: "#products" },
-  { name: "ERP Dashboard", href: "#dashboard" },
-  { name: "Solutions", href: "#solutions" },
-  { name: "About", href: "#about" },
-  { name: "Testimonials", href: "#testimonials" },
+  { name: "Features", href: "/#features" },
+  { name: "Products", href: "/#products" },
+  { name: "ERP Dashboard", href: "/#dashboard" },
+  { name: "Solutions", href: "/solutions" },
+  { name: "About", href: "/about" },
+  { name: "Testimonials", href: "/#testimonials" },
 ];
 
 export function Navbar() {

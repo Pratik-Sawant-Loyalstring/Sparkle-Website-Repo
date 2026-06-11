@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "retail-stores",
+    "title": "Retail Stores",
+    "tagline": "Everything a jewellery retail floor needs — and nothing it doesn't.",
+    "heroDesc": "Built for single-location jewellery retailers who need fast billing, accurate stock, and a system their staff can learn in a day.",
+    "overview": "Running a retail jewellery store means juggling walk-in customers, display stock, repairs, and daily reconciliation — all at once. Our Retail Store solution brings billing, RFID inventory, and reporting into one screen so your staff can focus on selling, not managing software.",
+    "highlights": [
+      {
+        "heading": "Fast Billing at the Counter",
+        "detail": "Generate GST-compliant invoices in seconds — barcode scan or RFID tap, and the item is added to the bill automatically."
+      },
+      {
+        "heading": "Display Stock Visibility",
+        "detail": "Know exactly which pieces are in which tray or showcase without manually counting. RFID scanning takes care of it."
+      },
+      {
+        "heading": "Daily Reports Without Effort",
+        "detail": "Opening and closing stock reports, sales summaries, and cash reconciliation — auto-generated every day."
+      },
+      {
+        "heading": "Simple Staff Onboarding",
+        "detail": "Role-based access means a new billing assistant is productive within an hour — they only see what they need."
+      }
+    ],
+    "useCases": [
+      "Single-store jewellery retailers",
+      "Boutique stores with high-value display inventory",
+      "Stores processing repairs and custom orders",
+      "Retailers transitioning from manual ledger to software"
+    ],
+    "stats": [
+      { "value": "< 1 day", "label": "Staff onboarding time" },
+      { "value": "5 min", "label": "Daily audit time" },
+      { "value": "100%", "label": "GST-compliant billing" }
+    ],
+    "seo": {
+      "metaTitle": "Jewellery Retail Store Management Software | YourBrand",
+      "metaDescription": "RFID inventory, fast GST billing, and automated daily reports for single-location jewellery retail stores. Get audit-ready in minutes.",
+      "keywords": ["jewellery retail software", "retail store inventory management", "jewellery billing software"]
+    }
+  },
+  {
+    "slug": "wholesale-distributors",
+    "title": "Wholesale Distributors",
+    "tagline": "Move high volumes. Maintain perfect records.",
+    "heroDesc": "Designed for jewellery wholesalers managing large catalogues, bulk orders, and multiple retail clients from a single operation.",
+    "overview": "Wholesale distribution demands precision at scale — hundreds of SKUs, large order volumes, credit-based transactions, and clients who need accurate dispatch records. Our Wholesale solution handles bulk RFID tagging, client-wise ledgers, and order fulfillment tracking so you always know what's going out and what's owed.",
+    "highlights": [
+      {
+        "heading": "Bulk RFID Tag Processing",
+        "detail": "Tag and record hundreds of items at intake in minutes — no manual entry, no label misprints."
+      },
+      {
+        "heading": "Client-Wise Ledger Management",
+        "detail": "Track credit limits, outstanding balances, and payment history per retail client automatically."
+      },
+      {
+        "heading": "Order Fulfillment Tracking",
+        "detail": "From order creation to dispatch, every item in every consignment is tracked with full traceability."
+      },
+      {
+        "heading": "Stock Ageing Reports",
+        "detail": "Identify slow-moving stock before it becomes a liability — see exactly how long every batch has been sitting."
+      }
+    ],
+    "useCases": [
+      "Jewellery wholesalers supplying multiple retail stores",
+      "Distributors managing consignment stock",
+      "Bulk order processing with client credit accounts",
+      "Operations needing dispatch-to-receipt traceability"
+    ],
+    "stats": [
+      { "value": "1000+", "label": "Items processed per session" },
+      { "value": "Full", "label": "Consignment traceability" },
+      { "value": "Real-time", "label": "Client ledger updates" }
+    ],
+    "seo": {
+      "metaTitle": "Wholesale Jewellery Distribution Management Software | YourBrand",
+      "metaDescription": "Bulk RFID tagging, client ledgers, and order fulfillment tracking for jewellery wholesalers and distributors.",
+      "keywords": ["wholesale jewellery software", "jewellery distribution management", "bulk inventory RFID wholesale"]
+    }
+  },
+  {
+    "slug": "manufacturers",
+    "title": "Manufacturers",
+    "tagline": "Track every gram from raw material to finished piece.",
+    "heroDesc": "End-to-end production tracking for jewellery manufacturers — from metal intake and karigar job allocation to quality check and final dispatch.",
+    "overview": "Manufacturing jewellery involves dozens of handoffs — raw metal in, karigar assignments, intermediate QC, polishing, setting, and final dispatch. Our Manufacturer solution gives you full visibility at every stage so nothing is lost, delayed, or unaccounted for.",
+    "highlights": [
+      {
+        "heading": "Raw Material Intake",
+        "detail": "Record metal and gemstone intake by weight, purity, and supplier — fully traceable to the finished item."
+      },
+      {
+        "heading": "Job Card & Karigar Tracking",
+        "detail": "Assign work orders to individual craftspeople, track issue and receipt weights, and flag variances automatically."
+      },
+      {
+        "heading": "Stage-Wise Production Tracking",
+        "detail": "Follow each piece through casting, filing, setting, polishing, and QC with timestamps at every stage."
+      },
+      {
+        "heading": "Wastage & Loss Monitoring",
+        "detail": "Compare issued vs. returned metal at each stage — spot unusual wastage before it becomes a pattern."
+      }
+    ],
+    "useCases": [
+      "Jewellery manufacturers with in-house karigar teams",
+      "Job-work factories handling third-party orders",
+      "Manufacturers managing gemstone procurement and usage",
+      "Operations requiring raw material to finished goods traceability"
+    ],
+    "stats": [
+      { "value": "100%", "label": "Stage-wise traceability" },
+      { "value": "Zero", "label": "Unaccounted metal loss" },
+      { "value": "Real-time", "label": "Production floor visibility" }
+    ],
+    "seo": {
+      "metaTitle": "Jewellery Manufacturing ERP & Production Tracking | YourBrand",
+      "metaDescription": "Full production tracking for jewellery manufacturers — raw material intake, karigar job cards, stage-wise progress, and wastage monitoring.",
+      "keywords": ["jewellery manufacturing software", "karigar tracking system", "jewellery production ERP"]
+    }
+  },
+  {
+    "slug": "multi-branch-chains",
+    "title": "Multi-branch Chains",
+    "tagline": "One brand, many stores, zero blind spots.",
+    "heroDesc": "Built for jewellery chains operating 3 or more locations — giving head office complete visibility while keeping each branch running independently.",
+    "overview": "Growing from one store to many introduces complexity that spreadsheets and phone calls can't handle. Our Multi-branch Chain solution gives you a unified view across every location — stock, sales, staff, and cash — while letting each branch operate at full speed with their own access.",
+    "highlights": [
+      {
+        "heading": "Centralised Head Office Dashboard",
+        "detail": "See every branch's stock levels, daily sales, and alerts from a single login — no calls to store managers needed."
+      },
+      {
+        "heading": "Inter-branch Stock Transfers",
+        "detail": "Move items between locations with a formal transfer workflow — raising, approving, dispatching, and receiving, all tracked."
+      },
+      {
+        "heading": "Branch-Level P&L",
+        "detail": "Compare profitability across locations — identify which branches are performing and which need attention."
+      },
+      {
+        "heading": "Unified Customer Records",
+        "detail": "A customer who buys at Branch A can be recognised and served at Branch B — purchase history travels with them."
+      }
+    ],
+    "useCases": [
+      "Jewellery chains with 3–50+ retail outlets",
+      "Franchise operators needing centralized oversight",
+      "Brands running both company-owned and franchise stores",
+      "Regional managers overseeing a cluster of branches"
+    ],
+    "stats": [
+      { "value": "Unlimited", "label": "Branch connections" },
+      { "value": "1", "label": "Unified head office login" },
+      { "value": "Real-time", "label": "Cross-branch inventory sync" }
+    ],
+    "seo": {
+      "metaTitle": "Multi-Branch Jewellery Chain Management Software | YourBrand",
+      "metaDescription": "Centralized inventory, inter-branch transfers, and branch-level P&L for jewellery chains with multiple retail locations.",
+      "keywords": ["multi-branch jewellery software", "jewellery chain management", "multi-store retail ERP"]
+    }
+  },
+  {
+    "slug": "custom-erp",
+    "title": "Custom ERP",
+    "tagline": "When off-the-shelf doesn't fit your workflow — we build it.",
+    "heroDesc": "A fully customised ERP solution built around how your jewellery business actually operates, not the other way around.",
+    "overview": "Every jewellery business has its own way of working — unique pricing logic, custom approval flows, specific integrations, or legacy systems that need to stay. Our Custom ERP engagement starts with your existing processes and builds a system that fits them exactly, with the flexibility to evolve as your business grows.",
+    "highlights": [
+      {
+        "heading": "Process Discovery & Mapping",
+        "detail": "We start by mapping your actual workflows — billing, production, procurement, HR — before writing a single line of code."
+      },
+      {
+        "heading": "Modular Architecture",
+        "detail": "Pick the modules you need now and add more later — inventory, POS, manufacturing, HR, and analytics are all available independently."
+      },
+      {
+        "heading": "Third-Party Integrations",
+        "detail": "Connect to your existing accounting software, GST portal, payment gateway, or e-commerce platform."
+      },
+      {
+        "heading": "Dedicated Implementation Support",
+        "detail": "Our team handles data migration, staff training, and a parallel-run period so the switchover is risk-free."
+      }
+    ],
+    "useCases": [
+      "Large jewellery businesses with complex custom workflows",
+      "Groups with both manufacturing and retail operations",
+      "Businesses needing integration with legacy accounting systems",
+      "Enterprises requiring custom reporting and compliance modules"
+    ],
+    "stats": [
+      { "value": "100%", "label": "Built to your workflow" },
+      { "value": "Modular", "label": "Add what you need, when you need it" },
+      { "value": "Dedicated", "label": "Implementation team" }
+    ],
+    "seo": {
+      "metaTitle": "Custom Jewellery ERP Development & Implementation | YourBrand",
+      "metaDescription": "A fully custom ERP built around your jewellery business — manufacturing, retail, wholesale, or multi-branch. Process-first implementation with dedicated support.",
+      "keywords": ["custom jewellery ERP", "bespoke jewellery software", "jewellery business ERP development"]
+    }
+  }
+]

@@ -2,16 +2,30 @@
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
 import React from "react";
+import ecosystemData from "@/data/ecosystem.json";
 
-const products = [
-  { name: "Smart RFID Tags", category: "Hardware", desc: "Ultra-thin, tamper-proof tags designed specifically for jewellery." },
-  { name: "Long-Range Scanners", category: "Hardware", desc: "Handheld and fixed readers capable of scanning 500+ items per second." },
-  { name: "Jewellery ERP Suite", category: "Software", desc: "Comprehensive enterprise resource planning with real-time sync." },
-  { name: "Mobile Inventory App", category: "App", desc: "iOS & Android apps for staff to audit stock on the go." },
-];
+const badgeStyles: Record<string, string> = {
+  Hardware: "bg-primary/10 text-primary border border-primary/20",
+  Software: "bg-secondary text-secondary-foreground border border-transparent",
+  "iOS & Android": "bg-muted text-foreground border border-border",
+};
 
-function ProductCard({ product, idx }: { product: any; idx: number }) {
+function badgeClass(badge: string) {
+  return badgeStyles[badge] ?? "bg-primary/10 text-primary border border-primary/20";
+}
+
+type EcosystemItem = (typeof ecosystemData)[number];
+
+function getProductImage(product: EcosystemItem): string | undefined {
+  return (product as { image?: string }).image;
+}
+
+function ProductCard({ product, idx }: { product: EcosystemItem; idx: number }) {
+  const productImage = getProductImage(product);
+
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   
@@ -46,42 +60,58 @@ function ProductCard({ product, idx }: { product: any; idx: number }) {
       transition={{ duration: 0.6, delay: idx * 0.1 }}
       style={{ perspective: 1000 }}
     >
-      <motion.div
-        onMouseMove={handleMouseMove}
-        onMouseLeave={handleMouseLeave}
-        style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
-        className="relative h-[400px] rounded-3xl bg-card border border-border overflow-hidden cursor-pointer group"
-      >
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent z-10" />
-        
-        {/* Placeholder for Product Image */}
-        <div className="absolute inset-0 bg-secondary/10 group-hover:bg-secondary/20 transition-colors duration-500 flex items-center justify-center overflow-hidden">
-          {/* Abstract product shape */}
-          <motion.div
-            style={{ translateZ: 50 }}
-            className="w-32 h-32 rounded-2xl bg-gradient-to-br from-accent-gold to-soft-gold opacity-50 blur-2xl group-hover:opacity-80 transition-opacity duration-500"
-          />
-          <div className="absolute w-48 h-48 border border-primary/20 rounded-full group-hover:scale-110 transition-transform duration-700" />
-        </div>
+      <Link href={`/ecosystem/${product.slug}`} className="block">
+        <motion.div
+          onMouseMove={handleMouseMove}
+          onMouseLeave={handleMouseLeave}
+          style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
+          className="relative h-[440px] rounded-3xl bg-card border border-border hover:border-primary/50 transition-colors duration-500 overflow-hidden cursor-pointer group flex flex-col"
+        >
+          {/* Top 70% — Visual */}
+          <div className="relative basis-[70%] shrink-0 min-h-0 overflow-hidden flex items-center justify-center bg-gradient-to-br from-secondary/20 via-card to-card">
+            {/* Soft brand glow behind the visual (kept subtle so it never hides the image) */}
+            <div className="absolute w-44 h-44 rounded-full bg-gradient-to-br from-accent-gold to-soft-gold opacity-25 blur-3xl group-hover:opacity-40 transition-opacity duration-500" />
+            {productImage ? (
+              <Image
+                src={productImage}
+                alt={product.title}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="object-contain p-6 drop-shadow-2xl group-hover:scale-105 transition-transform duration-500"
+              />
+            ) : (
+              <>
+                {/* Abstract product shape */}
+                <motion.div
+                  style={{ translateZ: 40 }}
+                  className="w-28 h-28 rounded-2xl bg-gradient-to-br from-accent-gold to-soft-gold opacity-50 blur-2xl group-hover:opacity-80 transition-opacity duration-500"
+                />
+                <div className="absolute w-44 h-44 border border-primary/20 rounded-full group-hover:scale-110 transition-transform duration-700" />
+              </>
+            )}
+          </div>
 
-        {/* Content */}
-        <div className="absolute inset-0 z-20 p-8 flex flex-col justify-end">
-          <motion.div style={{ translateZ: 40 }}>
-            <span className="text-xs font-bold uppercase tracking-widest text-primary mb-2 block">
-              {product.category}
+          {/* Bottom 30% — Text & details */}
+          <div className="relative basis-[30%] shrink-0 min-h-0 border-t border-border/50 bg-card px-6 py-4 flex flex-col justify-center gap-1.5">
+            <span
+              className={`inline-block self-start text-[10px] font-accent font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full ${badgeClass(
+                product.badge
+              )}`}
+            >
+              {product.badge}
             </span>
-            <h3 className="text-2xl font-heading font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
-              {product.name}
+            <h3 className="text-lg font-heading font-bold text-foreground leading-tight group-hover:text-primary transition-colors">
+              {product.title}
             </h3>
-            <p className="text-muted-foreground text-sm mb-6 max-w-xs">
-              {product.desc}
+            <p className="text-muted-foreground text-xs line-clamp-1">
+              {product.tagline}
             </p>
-            <div className="flex items-center text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
-              View Product <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            <div className="flex items-center text-xs font-semibold text-foreground group-hover:text-primary transition-colors">
+              View Product <ArrowRight className="ml-1.5 w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
             </div>
-          </motion.div>
-        </div>
-      </motion.div>
+          </div>
+        </motion.div>
+      </Link>
     </motion.div>
   );
 }
@@ -116,8 +146,8 @@ export function ProductShowcase() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {products.map((product, idx) => (
-            <ProductCard key={idx} product={product} idx={idx} />
+          {ecosystemData.map((product, idx) => (
+            <ProductCard key={product.slug} product={product} idx={idx} />
           ))}
         </div>
       </div>

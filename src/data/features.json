@@ -1,0 +1,374 @@
+[
+  {
+    "slug": "rfid-inventory-tracking",
+    "title": "RFID Inventory Tracking",
+    "icon": "ScanLine",
+    "image": "/images/features/rfid-inventory-tracking.png",
+    "shortDesc": "Track thousands of items in seconds with precision.",
+    "heroTagline": "From hours to seconds — RFID changes everything.",
+    "overview": "Our RFID Inventory Tracking system lets you scan and locate thousands of tagged items in a single pass — no line-of-sight needed. Built for jewellery retailers, this technology eliminates manual counting errors and gives you a live, accurate picture of your entire stock at any moment.",
+    "benefits": [
+      { "heading": "Bulk Scanning", "detail": "Read up to 1,000 tags per second — complete a full store audit in under 5 minutes." },
+      { "heading": "Zero Line-of-Sight Required", "detail": "Scan through display cases, drawers, and packaging without touching a single item." },
+      { "heading": "Error Elimination", "detail": "Automated reading removes human counting errors, shrinkage discrepancies, and duplicate entries." },
+      { "heading": "Location Awareness", "detail": "Know exactly which shelf, drawer, or display holds every item at all times." }
+    ],
+    "useCases": [
+      "Daily opening/closing stock verification",
+      "Loss prevention and shrinkage detection",
+      "Instant item search across the entire store",
+      "Audit preparation for compliance and insurance"
+    ],
+    "stats": [
+      { "value": "1000+", "label": "Tags scanned per second" },
+      { "value": "99.9%", "label": "Read accuracy" },
+      { "value": "5 min", "label": "Full store audit time" }
+    ],
+    "seo": {
+      "metaTitle": "RFID Inventory Tracking for Jewellery Stores | YourBrand",
+      "metaDescription": "Scan thousands of jewellery items in seconds with our precision RFID Inventory Tracking system. Eliminate counting errors and run full audits in under 5 minutes.",
+      "keywords": ["RFID inventory tracking", "jewellery RFID", "inventory management", "stock audit automation"]
+    }
+  },
+  {
+    "slug": "real-time-monitoring",
+    "title": "Real-Time Monitoring",
+    "icon": "Activity",
+    "image": "/images/features/real-time-monitoring.png",
+    "shortDesc": "Live updates of stock levels and movements.",
+    "heroTagline": "Always know what's moving, what's missing, and what's next.",
+    "overview": "Real-Time Monitoring gives you a live pulse on your inventory — every addition, sale, transfer, or discrepancy is reflected instantly across all your screens. No refresh needed, no waiting for batch updates.",
+    "benefits": [
+      { "heading": "Instant Alerts", "detail": "Get notified the moment stock drops below your threshold or an anomaly is detected." },
+      { "heading": "Live Movement Log", "detail": "Every item movement — from intake to sale — is recorded with timestamp and user attribution." },
+      { "heading": "Multi-Device Access", "detail": "Monitor from desktop, tablet, or mobile without losing fidelity or speed." },
+      { "heading": "Branch Sync", "detail": "Changes in one store reflect across the entire network in under a second." }
+    ],
+    "useCases": [
+      "Catching shrinkage as it happens",
+      "Monitoring high-value item movements",
+      "Tracking inter-branch transfers in real time",
+      "Supervisor oversight during peak hours"
+    ],
+    "stats": [
+      { "value": "<1s", "label": "Update latency" },
+      { "value": "24/7", "label": "Continuous monitoring" },
+      { "value": "100%", "label": "Event traceability" }
+    ],
+    "seo": {
+      "metaTitle": "Real-Time Inventory Monitoring for Jewellery Retail | YourBrand",
+      "metaDescription": "Live stock level updates, instant alerts, and full movement traceability — Real-Time Monitoring keeps you in control of your jewellery inventory at all times.",
+      "keywords": ["real-time inventory monitoring", "live stock tracking", "jewellery retail management"]
+    }
+  },
+  {
+    "slug": "billing-and-erp",
+    "title": "Billing & ERP",
+    "icon": "CreditCard",
+    "image": "/images/features/billing-and-erp.png",
+    "shortDesc": "Seamless invoicing and complete enterprise management.",
+    "heroTagline": "One system for every transaction, every department.",
+    "overview": "Our integrated Billing & ERP module connects sales, inventory, accounts, and HR into a single unified system. Say goodbye to reconciling data across disconnected tools — every invoice, purchase order, and payroll entry lives in one place.",
+    "benefits": [
+      { "heading": "Auto-Invoice Generation", "detail": "Generate GST-compliant invoices instantly at the point of sale." },
+      { "heading": "Purchase Order Management", "detail": "Raise, approve, and track POs from vendor to shelf with full audit trails." },
+      { "heading": "Accounts Payable & Receivable", "detail": "Track outstanding payments, credit limits, and aging reports automatically." },
+      { "heading": "Payroll Integration", "detail": "Connect staff records to automated payroll calculation and slip generation." }
+    ],
+    "useCases": [
+      "Daily billing at retail counters",
+      "Vendor payment scheduling",
+      "Tax filing preparation",
+      "Profit & loss reporting per branch"
+    ],
+    "stats": [
+      { "value": "0", "label": "Manual reconciliation steps" },
+      { "value": "100%", "label": "GST compliance" },
+      { "value": "Real-time", "label": "Financial visibility" }
+    ],
+    "seo": {
+      "metaTitle": "Billing & ERP Software for Jewellery Businesses | YourBrand",
+      "metaDescription": "GST-ready invoicing, purchase orders, accounts, and payroll — all in one ERP system built for jewellery retailers.",
+      "keywords": ["jewellery ERP software", "billing software jewellery", "GST invoicing retail"]
+    }
+  },
+  {
+    "slug": "barcode-rfid",
+    "title": "Barcode + RFID",
+    "icon": "Barcode",
+    "image": "/images/features/barcode-rfid.png",
+    "shortDesc": "Hybrid tracking system for maximum compatibility.",
+    "heroTagline": "The best of both worlds — barcodes and RFID working as one.",
+    "overview": "Not every item needs a full RFID tag, and not every workflow has RFID readers yet. Our Hybrid Barcode + RFID system lets you operate both in parallel — using RFID where speed matters and barcodes where simplicity is preferred — with a unified backend.",
+    "benefits": [
+      { "heading": "Flexible Tagging", "detail": "Assign barcodes to bulk items and RFID to high-value or high-velocity SKUs." },
+      { "heading": "Unified Database", "detail": "Both barcodes and RFID tags map to the same item master — no duplicated records." },
+      { "heading": "Hardware Freedom", "detail": "Use existing barcode scanners alongside new RFID readers without replacing infrastructure." },
+      { "heading": "Gradual Migration", "detail": "Transition from barcodes to RFID at your own pace, department by department." }
+    ],
+    "useCases": [
+      "Retailers upgrading from barcode-only systems",
+      "Mixed-SKU environments with varied item values",
+      "Warehouses with partial RFID reader coverage",
+      "Franchise stores at different technology maturity levels"
+    ],
+    "stats": [
+      { "value": "2-in-1", "label": "Tracking technology" },
+      { "value": "100%", "label": "Backward compatibility" },
+      { "value": "Zero", "label": "Data silos between systems" }
+    ],
+    "seo": {
+      "metaTitle": "Hybrid Barcode and RFID Tracking System | YourBrand",
+      "metaDescription": "Run barcodes and RFID together in one unified system. Migrate at your pace with full backward compatibility for jewellery and retail businesses.",
+      "keywords": ["barcode RFID hybrid", "dual tracking system", "inventory barcode RFID jewellery"]
+    }
+  },
+  {
+    "slug": "multi-store-control",
+    "title": "Multi-Store Control",
+    "icon": "Store",
+    "image": "/images/features/multi-store-control.png",
+    "shortDesc": "Manage multiple branches from a single unified dashboard.",
+    "heroTagline": "Run every store as if you're standing inside it.",
+    "overview": "Multi-Store Control gives regional managers and business owners a centralized command center — view stock, sales, staff, and performance across every branch without switching between systems or calling store managers.",
+    "benefits": [
+      { "heading": "Centralized Dashboard", "detail": "One login to see all branches — inventory, sales, staff, and alerts in one view." },
+      { "heading": "Inter-Branch Transfers", "detail": "Initiate and track stock transfers between stores with full approval workflows." },
+      { "heading": "Per-Branch Reporting", "detail": "Drill down into any branch's P&L, stock levels, or staff performance independently." },
+      { "heading": "Role-Based Access", "detail": "Store managers see their branch; regional heads see the region; owners see everything." }
+    ],
+    "useCases": [
+      "Jewellery chains with 5–50+ locations",
+      "Franchise networks requiring central oversight",
+      "Regional managers auditing underperforming branches",
+      "Head office planning inter-store stock rebalancing"
+    ],
+    "stats": [
+      { "value": "Unlimited", "label": "Branch connections" },
+      { "value": "1", "label": "Unified dashboard" },
+      { "value": "Real-time", "label": "Cross-branch visibility" }
+    ],
+    "seo": {
+      "metaTitle": "Multi-Store Inventory Control for Jewellery Chains | YourBrand",
+      "metaDescription": "Manage all your jewellery store branches from one dashboard. Real-time stock, sales, and staff visibility across every location.",
+      "keywords": ["multi-store inventory management", "jewellery chain software", "branch management system"]
+    }
+  },
+  {
+    "slug": "smart-dashboard",
+    "title": "Smart Dashboard",
+    "icon": "LayoutDashboard",
+    "image": "/images/features/smart-dashboard.png",
+    "shortDesc": "Intuitive UI with actionable insights at a glance.",
+    "heroTagline": "Your entire business, visible in 30 seconds.",
+    "overview": "The Smart Dashboard is the nerve center of your operations — a carefully designed interface that surfaces the metrics that matter most without overwhelming you with noise. Customizable widgets, role-based views, and clean data visualization make decision-making faster.",
+    "benefits": [
+      { "heading": "Customizable Widgets", "detail": "Pin the KPIs most relevant to your role — sales today, low-stock alerts, pending orders." },
+      { "heading": "Role-Specific Views", "detail": "Cashiers, store managers, and executives each see a view built for their work." },
+      { "heading": "No Training Required", "detail": "Designed so that anyone can navigate confidently on day one." },
+      { "heading": "Dark & Light Modes", "detail": "Optimized for both backroom offices and bright showroom floors." }
+    ],
+    "useCases": [
+      "Morning briefings before store opens",
+      "Real-time monitoring during peak hours",
+      "End-of-day reconciliation",
+      "Executive overview during board reviews"
+    ],
+    "stats": [
+      { "value": "< 3s", "label": "Dashboard load time" },
+      { "value": "12+", "label": "Customizable widget types" },
+      { "value": "100%", "label": "Role-specific views" }
+    ],
+    "seo": {
+      "metaTitle": "Smart Business Dashboard for Jewellery Retailers | YourBrand",
+      "metaDescription": "An intuitive, role-based dashboard giving jewellery store owners and managers actionable insights with zero training required.",
+      "keywords": ["smart dashboard retail", "jewellery business dashboard", "inventory dashboard software"]
+    }
+  },
+  {
+    "slug": "live-analytics",
+    "title": "Live Analytics",
+    "icon": "LineChart",
+    "image": "/images/features/live-analytics.png",
+    "shortDesc": "Advanced reporting on sales, stock, and trends.",
+    "heroTagline": "Turn raw data into the decisions that grow your business.",
+    "overview": "Live Analytics goes beyond basic reports — it surfaces trends, flags anomalies, and predicts demand so you can act before a problem becomes a loss. Every chart updates in real time from your actual transactional data.",
+    "benefits": [
+      { "heading": "Sales Trend Analysis", "detail": "Track revenue by hour, day, category, or staff member — slice and dice as needed." },
+      { "heading": "Stock Velocity Reports", "detail": "Know which items move fastest and which are sitting idle consuming capital." },
+      { "heading": "Anomaly Detection", "detail": "Automatic flags when sales drop, margins shrink, or stock moves unexpectedly." },
+      { "heading": "Exportable Reports", "detail": "Send any chart to PDF or Excel in one click for sharing with stakeholders." }
+    ],
+    "useCases": [
+      "Identifying seasonal demand patterns",
+      "Comparing performance across branches",
+      "Evaluating effectiveness of promotions",
+      "Planning restock based on velocity data"
+    ],
+    "stats": [
+      { "value": "Live", "label": "Data refresh rate" },
+      { "value": "50+", "label": "Pre-built report templates" },
+      { "value": "1-click", "label": "Export to PDF or Excel" }
+    ],
+    "seo": {
+      "metaTitle": "Live Retail Analytics & Reporting for Jewellery Stores | YourBrand",
+      "metaDescription": "Advanced real-time analytics for jewellery retailers — sales trends, stock velocity, and anomaly detection to drive smarter business decisions.",
+      "keywords": ["live retail analytics", "jewellery sales reporting", "inventory analytics software"]
+    }
+  },
+  {
+    "slug": "employee-tracking",
+    "title": "Employee Tracking",
+    "icon": "Users",
+    "image": "/images/features/employee-tracking.png",
+    "shortDesc": "Monitor staff performance and system access logs.",
+    "heroTagline": "Accountability without micromanagement.",
+    "overview": "Employee Tracking gives managers clear visibility into who did what, when — from sales processed to system actions taken. Paired with role-based permissions, it ensures the right people have access to the right data, with a complete audit trail behind every action.",
+    "benefits": [
+      { "heading": "Activity Logs", "detail": "Every system action — sale, edit, deletion, transfer — is logged with the responsible user." },
+      { "heading": "Performance Scorecards", "detail": "Automatically calculate each staff member's sales, conversion, and productivity metrics." },
+      { "heading": "Attendance Integration", "detail": "Link clock-in data with system activity to flag discrepancies." },
+      { "heading": "Access Control", "detail": "Define exactly what each role can view, edit, or delete — nothing more." }
+    ],
+    "useCases": [
+      "Investigating discrepancies or suspicious activity",
+      "Monthly staff performance reviews",
+      "Training new employees with accountability",
+      "Ensuring compliance with data access policies"
+    ],
+    "stats": [
+      { "value": "100%", "label": "Action traceability" },
+      { "value": "Role-based", "label": "Permission granularity" },
+      { "value": "Zero", "label": "Blind spots in activity log" }
+    ],
+    "seo": {
+      "metaTitle": "Employee Performance & Access Tracking for Retail | YourBrand",
+      "metaDescription": "Track staff performance, system access, and activity logs with full accountability — built for jewellery retailers and multi-branch businesses.",
+      "keywords": ["employee tracking retail", "staff performance monitoring", "system access log jewellery"]
+    }
+  },
+  {
+    "slug": "smart-reports",
+    "title": "Smart Reports",
+    "icon": "FileText",
+    "image": "/images/features/smart-reports.png",
+    "shortDesc": "Automated daily, weekly, and monthly business reports.",
+    "heroTagline": "Reports that write themselves — and actually get read.",
+    "overview": "Smart Reports takes your data and automatically compiles it into clear, readable reports delivered on your schedule. No more manually building spreadsheets at month-end — just open your inbox and find a concise summary of exactly what happened.",
+    "benefits": [
+      { "heading": "Scheduled Delivery", "detail": "Set daily, weekly, or monthly cadences — reports land in your inbox automatically." },
+      { "heading": "Custom Report Builder", "detail": "Select the metrics, date ranges, and branches you care about to build your own templates." },
+      { "heading": "Multi-Format Export", "detail": "Receive reports as PDF, Excel, or directly as in-app summaries." },
+      { "heading": "Stakeholder Sharing", "detail": "Automatically CC management, auditors, or investors on scheduled report runs." }
+    ],
+    "useCases": [
+      "Daily opening sales reports for managers",
+      "Weekly stock level summaries for buyers",
+      "Monthly P&L reports for ownership",
+      "Quarterly compliance packs for auditors"
+    ],
+    "stats": [
+      { "value": "3", "label": "Report cadences (daily, weekly, monthly)" },
+      { "value": "Auto", "label": "Generation and delivery" },
+      { "value": "0", "label": "Manual report-building hours" }
+    ],
+    "seo": {
+      "metaTitle": "Automated Business Reports for Jewellery Retailers | YourBrand",
+      "metaDescription": "Daily, weekly, and monthly business reports generated and delivered automatically. Custom templates, multi-format export, and zero manual effort.",
+      "keywords": ["automated business reports", "retail reporting software", "jewellery store reports"]
+    }
+  },
+  {
+    "slug": "tag-management",
+    "title": "Tag Management",
+    "icon": "Tag",
+    "image": "/images/features/tag-management.png",
+    "shortDesc": "Easily program and manage jewellery RFID tags.",
+    "heroTagline": "Every tag is a conversation your inventory has with your system.",
+    "overview": "Tag Management gives your team the tools to program, assign, track, and retire RFID tags on jewellery items with speed and precision. From encoding new tags at intake to decommissioning sold items, every tag lifecycle event is handled in one place.",
+    "benefits": [
+      { "heading": "Fast Tag Encoding", "detail": "Program tags with item data in seconds using our guided encoding interface." },
+      { "heading": "Tag-to-Item Linking", "detail": "Each tag is permanently linked to a unique item record in your database." },
+      { "heading": "Lifecycle Tracking", "detail": "Track every tag from first encoding through sale, return, or decommission." },
+      { "heading": "Lost Tag Detection", "detail": "Instantly identify items whose tags haven't been scanned within a set interval." }
+    ],
+    "useCases": [
+      "Tagging new jewellery arrivals at intake",
+      "Re-tagging returned or repaired items",
+      "Decommissioning tags after sale",
+      "Auditing tag health across the entire inventory"
+    ],
+    "stats": [
+      { "value": "< 5s", "label": "Tag encoding time per item" },
+      { "value": "1:1", "label": "Tag to item record mapping" },
+      { "value": "Full", "label": "Lifecycle visibility" }
+    ],
+    "seo": {
+      "metaTitle": "Jewellery RFID Tag Management System | YourBrand",
+      "metaDescription": "Program, assign, track, and retire RFID tags for jewellery items with precision. Full lifecycle management from intake to sale.",
+      "keywords": ["jewellery RFID tags", "tag management system", "RFID tag encoding jewellery"]
+    }
+  },
+  {
+    "slug": "reader-integration",
+    "title": "Reader Integration",
+    "icon": "Radio",
+    "image": "/images/features/reader-integration.png",
+    "shortDesc": "Plug-and-play compatibility with major RFID hardware.",
+    "heroTagline": "Works with the hardware you have. Ready for what's next.",
+    "overview": "Reader Integration ensures our software connects seamlessly with all major RFID reader brands — fixed readers, handheld scanners, tunnel readers, and desktop devices. No custom drivers, no vendor lock-in.",
+    "benefits": [
+      { "heading": "Multi-Vendor Support", "detail": "Compatible with Zebra, Impinj, Alien, Honeywell, and other major RFID hardware brands." },
+      { "heading": "Plug-and-Play Setup", "detail": "Connect a reader and it's detected automatically — no manual driver configuration." },
+      { "heading": "Fixed & Handheld", "detail": "Works with both fixed infrastructure readers and portable handheld devices." },
+      { "heading": "Firmware Agnostic", "detail": "Our integration layer normalizes data across firmware versions so upgrades don't break your workflow." }
+    ],
+    "useCases": [
+      "Deploying fixed readers at store entrances and exits",
+      "Arming staff with handheld scanners for cycle counts",
+      "Installing tunnel readers at shipping/receiving docks",
+      "Connecting desktop readers at POS stations"
+    ],
+    "stats": [
+      { "value": "15+", "label": "Compatible hardware brands" },
+      { "value": "Zero", "label": "Custom driver setup" },
+      { "value": "All", "label": "Reader form factors supported" }
+    ],
+    "seo": {
+      "metaTitle": "RFID Reader Integration for Jewellery & Retail Systems | YourBrand",
+      "metaDescription": "Plug-and-play RFID reader integration supporting Zebra, Impinj, Honeywell, and 15+ other brands. Fixed, handheld, and tunnel reader support.",
+      "keywords": ["RFID reader integration", "RFID hardware compatibility", "jewellery RFID reader software"]
+    }
+  },
+  {
+    "slug": "automated-audit",
+    "title": "Automated Audit",
+    "icon": "ClipboardCheck",
+    "image": "/images/features/automated-audit.png",
+    "shortDesc": "Run stock audits in minutes instead of days.",
+    "heroTagline": "Audit day is now just another Tuesday.",
+    "overview": "Automated Audit replaces the dreaded annual inventory count with an ongoing, automated process. Continuous scanning and discrepancy detection mean your inventory is always audit-ready — no shutting the store, no all-nighters counting items.",
+    "benefits": [
+      { "heading": "Continuous Audit Mode", "detail": "Ongoing RFID scanning keeps your count continuously updated without manual intervention." },
+      { "heading": "Discrepancy Alerts", "detail": "Instant notification when actual stock diverges from system records beyond your set threshold." },
+      { "heading": "Audit Reports", "detail": "One-click generation of a compliance-ready audit report with timestamps and sign-off fields." },
+      { "heading": "Zero Business Disruption", "detail": "Run a full audit while the store is open — no closures, no overtime." }
+    ],
+    "useCases": [
+      "Replacing annual physical inventory counts",
+      "Preparing for insurance or compliance audits",
+      "Post-holiday season stock reconciliation",
+      "Investigating theft or shrinkage events"
+    ],
+    "stats": [
+      { "value": "5 min", "label": "Full store audit time" },
+      { "value": "0", "label": "Store closure required" },
+      { "value": "Always", "label": "Audit-ready status" }
+    ],
+    "seo": {
+      "metaTitle": "Automated Stock Audit System for Jewellery Stores | YourBrand",
+      "metaDescription": "Replace manual inventory counts with automated RFID audits. Full store audit in 5 minutes with zero business disruption.",
+      "keywords": ["automated stock audit", "inventory audit software", "RFID audit jewellery retail"]
+    }
+  }
+]

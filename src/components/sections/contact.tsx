@@ -1,14 +1,14 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
 import { Label } from "../ui/label";
 
 export function Contact() {
   return (
-    <section className="py-32 relative bg-background overflow-hidden">
+    <section id="contact" className="py-32 relative bg-background overflow-hidden">
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[150px] pointer-events-none" />
       
       <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16">
@@ -32,17 +32,17 @@ export function Contact() {
               </div>
               <div>
                 <div className="text-sm text-muted-foreground mb-1">Call Us Directly</div>
-                <div className="font-heading font-bold text-xl text-foreground">+91 98765 43210</div>
+                <div className="font-heading font-bold text-lg text-foreground">+91 8806880990, +91 9730767371</div>
               </div>
             </div>
 
             <div className="flex items-center gap-6 p-6 rounded-2xl bg-card border border-border group hover:border-primary/50 transition-colors">
               <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                <MessageCircle className="w-6 h-6" />
+                <Mail className="w-6 h-6" />
               </div>
               <div>
-                <div className="text-sm text-muted-foreground mb-1">WhatsApp Support</div>
-                <div className="font-heading font-bold text-xl text-foreground">Chat with Sales</div>
+                <div className="text-sm text-muted-foreground mb-1">Email Us</div>
+                <div className="font-heading font-bold text-lg text-foreground break-all">contact@loyalstring.com</div>
               </div>
             </div>
 
@@ -52,7 +52,11 @@ export function Contact() {
               </div>
               <div>
                 <div className="text-sm text-muted-foreground mb-1">Headquarters</div>
-                <div className="font-heading font-bold text-lg text-foreground">Cyber City, Gurugram, India</div>
+                <div className="font-heading font-bold text-base text-foreground leading-relaxed">
+                  S.No. 10/11, Row House No. D/6, Sunshine Vilas,<br />
+                  Rahatani, Shiwar Garden, Pune,<br />
+                  Maharashtra 411017
+                </div>
               </div>
             </div>
           </div>
