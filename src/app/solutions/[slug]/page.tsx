@@ -54,7 +54,7 @@ export default async function SolutionDetailPage({ params }: Props) {
       <Navbar />
 
       {/* Hero */}
-      <section className="container mx-auto px-6 pt-32 pb-14">
+      <section className="container mx-auto px-6 pt-32 pb-14 text-center">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-card border border-primary/30 mb-6">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
@@ -64,13 +64,13 @@ export default async function SolutionDetailPage({ params }: Props) {
             Solution
           </span>
         </div>
-        <h1 className="text-4xl md:text-6xl font-heading font-bold text-foreground leading-[1.1] mb-5 max-w-3xl">
+        <h1 className="text-4xl md:text-6xl font-heading font-bold text-foreground leading-[1.1] mb-5 max-w-3xl mx-auto">
           {solution.title}
         </h1>
-        <p className="text-xl md:text-2xl font-heading font-medium text-primary mb-5 max-w-3xl">
+        <p className="text-xl md:text-2xl font-heading font-medium text-primary mb-5 max-w-3xl mx-auto">
           {solution.tagline}
         </p>
-        <p className="text-lg text-muted-foreground font-sans max-w-2xl">
+        <p className="text-lg text-muted-foreground font-sans max-w-2xl mx-auto">
           {solution.heroDesc}
         </p>
 

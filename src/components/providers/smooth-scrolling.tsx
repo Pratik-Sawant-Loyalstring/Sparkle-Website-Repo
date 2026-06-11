@@ -15,13 +15,23 @@ function ScrollReset() {
     if (!lenis) return;
     const hash = window.location.hash;
     if (hash) {
-      requestAnimationFrame(() => {
+      // The destination page may still be laying out (images loading, sections
+      // mounting), which shifts element positions. Re-scroll to the target a few
+      // times so it locks onto the correct section once layout settles.
+      const scrollToHash = () => {
         const el = document.querySelector(hash);
         if (el) lenis.scrollTo(el as HTMLElement, { offset: NAV_OFFSET });
-      });
-    } else {
-      lenis.scrollTo(0, { immediate: true });
+      };
+      const timers = [0, 120, 300, 600].map((delay) =>
+        window.setTimeout(() => requestAnimationFrame(scrollToHash), delay)
+      );
+      window.addEventListener("load", scrollToHash);
+      return () => {
+        timers.forEach(window.clearTimeout);
+        window.removeEventListener("load", scrollToHash);
+      };
     }
+    lenis.scrollTo(0, { immediate: true });
   }, [pathname, lenis]);
 
   // Smoothly scroll to in-page anchors when the hash changes on the same page.

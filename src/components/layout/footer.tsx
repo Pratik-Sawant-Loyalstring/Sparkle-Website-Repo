@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Globe, Mail, MessageCircle, Phone, ArrowRight } from "lucide-react";
+import { Mail, MapPin, Phone, ArrowRight } from "lucide-react";
 import { Button } from "../ui/button";
 import { Input } from "../ui/input";
 
@@ -24,29 +24,67 @@ export function Footer() {
             <p className="text-muted-foreground text-sm leading-relaxed">
               Total Control. Zero Loss. The ultimate RFID inventory and ERP solution for modern jewellery enterprises.
             </p>
-            <div className="flex items-center gap-4">
-              {[Globe, Mail, MessageCircle, Phone].map((Icon, i) => (
-                <Link key={i} href="#" className="w-10 h-10 rounded-full bg-background border border-border flex items-center justify-center text-foreground hover:bg-primary hover:border-primary hover:text-primary-foreground transition-all">
-                  <Icon className="w-4 h-4" />
-                </Link>
-              ))}
-            </div>
+            <ul className="space-y-3">
+              <li>
+                <a
+                  href="tel:+918806880990"
+                  className="group flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  <span className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-foreground group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground transition-all shrink-0">
+                    <Phone className="w-4 h-4" />
+                  </span>
+                  <span>+91 8806880990, +91 9730767371</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:contact@loyalstring.com"
+                  className="group flex items-center gap-3 text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  <span className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-foreground group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground transition-all shrink-0">
+                    <Mail className="w-4 h-4" />
+                  </span>
+                  <span className="break-all">contact@loyalstring.com</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.google.com/?q=Sunshine+Vilas+Rahatani+Shiwar+Garden+Pune+Maharashtra+411017"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-start gap-3 text-sm text-muted-foreground hover:text-primary transition-colors"
+                >
+                  <span className="w-9 h-9 rounded-full bg-background border border-border flex items-center justify-center text-foreground group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground transition-all shrink-0">
+                    <MapPin className="w-4 h-4" />
+                  </span>
+                  <span className="leading-relaxed">
+                    S.No. 10/11, Row House No. D/6, Sunshine Vilas, Rahatani, Shiwar Garden, Pune, Maharashtra 411017
+                  </span>
+                </a>
+              </li>
+            </ul>
           </div>
 
           {/* Quick Links */}
           <div>
             <h4 className="font-heading font-bold text-foreground mb-6">Quick Links</h4>
             <ul className="space-y-4">
-              {["Features", "Hardware", "Software", "Pricing", "About Us", "Contact"].map((link) => (
-                <li key={link}>
-                  <Link href={`#${link.toLowerCase().replace(" ", "-")}`} className="text-muted-foreground hover:text-primary transition-colors text-sm">
-                    {link}
+              {[
+                { label: "Features", href: "/#features" },
+                { label: "Hardware", href: "/#products" },
+                { label: "Software", href: "/#dashboard" },
+                // { label: "Pricing", href: "/#contact" },
+                { label: "About Us", href: "/about" },
+                { label: "Contact", href: "/#contact" },
+              ].map((link) => (
+                <li key={link.label}>
+                  <Link href={link.href} className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                    {link.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
-
           {/* Solutions */}
           <div>
             <h4 className="font-heading font-bold text-foreground mb-6">Solutions</h4>
@@ -86,10 +124,10 @@ export function Footer() {
           <p className="text-muted-foreground text-sm">
             © {new Date().getFullYear()} Sparkle RFID ERP. All rights reserved.
           </p>
-          <div className="flex gap-6">
+          {/* <div className="flex gap-6">
             <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</Link>
             <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </footer>

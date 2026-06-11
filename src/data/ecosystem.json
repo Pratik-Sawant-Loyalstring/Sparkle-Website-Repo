@@ -157,6 +157,8 @@
     "title": "Jewellery ERP Suite",
     "category": "Software",
     "badge": "Software",
+    "image": "/images/ecosystem/jewellery-erp-suite.png",
+    "fit": "cover",
     "tagline": "The brain of your entire jewellery operation.",
     "heroDesc": "A complete ERP built exclusively for jewellery businesses — connecting inventory, billing, manufacturing, HR, and analytics into a single system that runs your entire operation.",
     "overview": "The Jewellery ERP Suite is the central software layer that connects every part of the ecosystem. It receives data from RFID tags and scanners, drives the POS machine, syncs with the mobile app, and surfaces everything through dashboards and reports. Whether you run a single store, a manufacturing unit, or a chain — the ERP is where all your data lives and every decision gets made.",

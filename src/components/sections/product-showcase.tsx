@@ -23,8 +23,13 @@ function getProductImage(product: EcosystemItem): string | undefined {
   return (product as { image?: string }).image;
 }
 
+function getProductFit(product: EcosystemItem): "cover" | "contain" {
+  return (product as { fit?: "cover" | "contain" }).fit === "cover" ? "cover" : "contain";
+}
+
 function ProductCard({ product, idx }: { product: EcosystemItem; idx: number }) {
   const productImage = getProductImage(product);
+  const productFit = getProductFit(product);
 
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -77,7 +82,11 @@ function ProductCard({ product, idx }: { product: EcosystemItem; idx: number }) 
                 alt={product.title}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                className="object-contain p-6 drop-shadow-2xl group-hover:scale-105 transition-transform duration-500"
+                className={
+                  productFit === "cover"
+                    ? "object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    : "object-contain p-6 drop-shadow-2xl group-hover:scale-105 transition-transform duration-500"
+                }
               />
             ) : (
               <>

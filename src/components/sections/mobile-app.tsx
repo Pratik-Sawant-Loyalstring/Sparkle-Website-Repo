@@ -1,9 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
 import { Apple, Play } from "lucide-react";
 import { Button } from "../ui/button";
+import Image from "next/image";
 
 export function MobileApp() {
   return (
@@ -59,16 +59,16 @@ export function MobileApp() {
           <motion.div
             animate={{ y: [-15, 15, -15] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute z-20 w-72 h-[580px] bg-black rounded-[3rem] border-4 border-zinc-800 shadow-2xl overflow-hidden p-2"
+            className="absolute z-20 w-72 h-[500px] bg-black rounded-[3rem] border-4 border-zinc-800 shadow-2xl overflow-hidden p-2"
           >
             {/* Screen */}
             <div className="w-full h-full bg-background rounded-[2.5rem] overflow-hidden relative">
               <Image
-                src="/images/app/mobile-inventory-screen.png"
+                src="/images/app/mobile-inventory-screen1.png"
                 alt="Sparkle mobile inventory app screen"
                 fill
                 sizes="288px"
-                className="object-cover object-top"
+                className="object-cover"
                 priority
               />
             </div>
@@ -78,7 +78,7 @@ export function MobileApp() {
           <motion.div
             animate={{ y: [10, -10, 10] }}
             transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-            className="absolute z-10 right-0 md:right-10 w-64 h-[500px] bg-black rounded-[2.5rem] border-[3px] border-zinc-800 shadow-xl opacity-60 overflow-hidden rotate-6 scale-90"
+            className="absolute z-10 right-0 md:right-10 w-64 h-[450px] bg-black rounded-[2.5rem] border-[3px] border-zinc-800 shadow-xl opacity-60 overflow-hidden rotate-6 scale-90"
           >
              <div className="w-full h-full bg-card rounded-[2.2rem] opacity-50" />
           </motion.div>

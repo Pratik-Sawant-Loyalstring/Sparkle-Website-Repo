@@ -27,6 +27,10 @@ function getItemImage(item: EcosystemItem): string | undefined {
   return (item as { image?: string }).image;
 }
 
+function getItemFit(item: EcosystemItem): "cover" | "contain" {
+  return (item as { fit?: "cover" | "contain" }).fit === "cover" ? "cover" : "contain";
+}
+
 export function generateStaticParams() {
   return ecosystemData.map((item) => ({ slug: item.slug }));
 }
@@ -54,6 +58,7 @@ export default async function EcosystemDetailPage({ params }: Props) {
 
   const related = ecosystemData.filter((i) => item.relatedSlugs.includes(i.slug));
   const itemImage = getItemImage(item);
+  const itemFit = getItemFit(item);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -100,19 +105,31 @@ export default async function EcosystemDetailPage({ params }: Props) {
           </div>
 
           {/* Right — product image */}
-          {itemImage && (
-            <div className="relative aspect-square w-full rounded-3xl bg-gradient-to-br from-secondary/20 via-card to-card border border-border/50 overflow-hidden">
-              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-2/3 h-2/3 rounded-full bg-gradient-to-br from-accent-gold to-soft-gold opacity-25 blur-3xl" />
-              <Image
-                src={itemImage}
-                alt={item.title}
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-contain p-12 drop-shadow-2xl"
-                priority
-              />
-            </div>
-          )}
+          {itemImage &&
+            (itemFit === "cover" ? (
+              <div className="relative aspect-video w-full rounded-3xl overflow-hidden border border-border/50 shadow-xl bg-card">
+                <Image
+                  src={itemImage}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-top"
+                  priority
+                />
+              </div>
+            ) : (
+              <div className="relative aspect-square w-full rounded-3xl bg-gradient-to-br from-secondary/20 via-card to-card border border-border/50 overflow-hidden">
+                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-2/3 h-2/3 rounded-full bg-gradient-to-br from-accent-gold to-soft-gold opacity-25 blur-3xl" />
+                <Image
+                  src={itemImage}
+                  alt={item.title}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-contain p-12 drop-shadow-2xl"
+                  priority
+                />
+              </div>
+            ))}
         </div>
 
         {/* Stats strip */}
