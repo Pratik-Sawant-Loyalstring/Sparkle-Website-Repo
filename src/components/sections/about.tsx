@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CheckCircle2, Server, BarChart3, Fingerprint } from "lucide-react";
+import Image from "next/image";
+import { Server, BarChart3, Fingerprint } from "lucide-react";
 
 export function About() {
   const points = [
@@ -13,51 +14,29 @@ export function About() {
   return (
     <section id="about" className="py-32 relative bg-background">
       <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-        {/* Left: Animated ERP Mockup */}
+        {/* Left: RFID Scanning Image (No rounded corners, full size) */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8 }}
-          className="relative h-[600px] w-full rounded-3xl border border-border bg-card shadow-2xl overflow-hidden group"
+          className="relative h-[550px] w-full border border-border bg-card shadow-2xl overflow-hidden group"
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent" />
-          
-          {/* Glass header */}
-          <div className="h-16 border-b border-border/50 bg-glass backdrop-blur-md flex items-center px-6 gap-4">
-            <div className="flex gap-2">
-              <div className="w-3 h-3 rounded-full bg-destructive/80" />
-              <div className="w-3 h-3 rounded-full bg-secondary/80" />
-              <div className="w-3 h-3 rounded-full bg-primary/80" />
-            </div>
-            <div className="h-6 w-48 bg-foreground/5 rounded-md ml-4" />
-          </div>
-
-          {/* Dashboard Content Mockup */}
-          <div className="p-8 grid gap-6">
-            <div className="grid grid-cols-3 gap-4">
-              {[1, 2, 3].map((i) => (
-                <div key={i} className="h-24 rounded-xl bg-glass border border-border/50 p-4">
-                  <div className="w-8 h-8 rounded-full bg-primary/20 mb-2" />
-                  <div className="h-4 w-16 bg-foreground/10 rounded mb-1" />
-                  <div className="h-6 w-24 bg-foreground/20 rounded" />
-                </div>
-              ))}
-            </div>
-            <div className="h-48 rounded-xl bg-glass border border-border/50 p-4 relative overflow-hidden">
-              <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-primary/20 to-transparent" />
-              <svg viewBox="0 0 100 50" className="absolute bottom-0 w-full h-full preserve-3d opacity-50">
-                <path d="M0,50 L0,40 C20,30 40,50 60,20 C80,-10 100,30 100,30 L100,50 Z" fill="currentColor" className="text-primary" />
-              </svg>
-            </div>
-          </div>
-          
-          {/* Scanning Overlay Effect */}
+          <Image
+            src="/images/how-it-works/RFID Scanning Image.png"
+            alt="Jeweller scanning gold jewellery trays with an RFID reader"
+            fill
+            sizes="(max-width: 1024px) 100vw, 600px"
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+          {/* Subtle scanning laser line effect overlay */}
           <motion.div
             animate={{ top: ["0%", "100%", "0%"] }}
             transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
-            className="absolute left-0 right-0 h-[2px] bg-primary shadow-[0_0_15px_rgba(212,166,79,1)] z-10 opacity-50 group-hover:opacity-100 transition-opacity"
+            className="absolute left-0 right-0 h-[2px] bg-primary shadow-[0_0_15px_rgba(212,166,79,1)] z-10 opacity-60"
           />
+          {/* Soft dark vignette overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
         </motion.div>
 
         {/* Right: Text Content */}

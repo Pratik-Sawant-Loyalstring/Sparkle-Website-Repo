@@ -1,8 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import Image from "next/image";
-import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 import { Button } from "../ui/button";
 import { ArrowRight } from "lucide-react";
 
@@ -37,82 +36,7 @@ const backgroundSparkles = [
   { left: "92%", top: "78%", scale: 0.9, delay: 1.5 },
 ];
 
-// Floating Feature Cards Config
-const floatingCards = [
-  {
-    title: "RFID Tracking",
-    desc: "99.9% Accuracy",
-    icon: (
-      <svg className="w-5 h-5 text-[#D4A64F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
-      </svg>
-    ),
-    position: "top-[-5%] left-[-5%] lg:left-[-12%]",
-    delay: 0.2,
-  },
-  {
-    title: "Inventory Management",
-    desc: "Real-Time Updates",
-    icon: (
-      <svg className="w-5 h-5 text-[#D4A64F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-      </svg>
-    ),
-    position: "top-[12%] right-[-5%] lg:right-[-12%]",
-    delay: 0.3,
-  },
-  {
-    title: "Multi Store Control",
-    desc: "Live Synchronisation",
-    icon: (
-      <svg className="w-5 h-5 text-[#D4A64F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-      </svg>
-    ),
-    position: "bottom-[18%] left-[-5%] lg:left-[-12%]",
-    delay: 0.4,
-  },
-  {
-    title: "Manufacturing",
-    desc: "End-to-End Tracking",
-    icon: (
-      <svg className="w-5 h-5 text-[#D4A64F]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-      </svg>
-    ),
-    position: "bottom-[-3%] right-[-5%] lg:right-[-12%]",
-    delay: 0.5,
-  },
-];
-
 export function Hero() {
-  const x = useMotionValue(0);
-  const y = useMotionValue(0);
-
-  const mouseXSpring = useSpring(x, { stiffness: 150, damping: 30 });
-  const mouseYSpring = useSpring(y, { stiffness: 150, damping: 30 });
-
-  const rotateX = useTransform(mouseYSpring, [-0.5, 0.5], ["8deg", "-8deg"]);
-  const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], ["-8deg", "8deg"]);
-
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    const width = rect.width;
-    const height = rect.height;
-    const mouseX = e.clientX - rect.left;
-    const mouseY = e.clientY - rect.top;
-    const xPct = mouseX / width - 0.5;
-    const yPct = mouseY / height - 0.5;
-    x.set(xPct);
-    y.set(yPct);
-  };
-
-  const handleMouseLeave = () => {
-    x.set(0);
-    y.set(0);
-  };
-
   return (
     <section className="relative min-h-screen flex flex-col justify-between pt-28 pb-16 overflow-hidden bg-gradient-to-b from-white via-[#FAF8F5] to-[#F3EFE9] dark:from-[#050505] dark:via-[#0c0a05] dark:to-[#050505] transition-colors duration-500">
       
@@ -182,7 +106,7 @@ export function Hero() {
             initial={{ opacity: 0, x: -40 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="lg:col-span-6 flex flex-col items-start text-left max-w-2xl"
+            className="lg:col-span-5 flex flex-col items-start text-left max-w-2xl"
           >
             {/* Small Premium Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md border border-[#D4A64F]/30 text-xs md:text-sm font-semibold text-[#D4A64F] mb-6 shadow-[0_4px_20px_rgba(212,166,79,0.1)]">
@@ -244,92 +168,29 @@ export function Hero() {
             </div>
           </motion.div>
 
-          {/* RIGHT SIDE: Premium Mockup & Floating Cards */}
+          {/* RIGHT SIDE: Premium Image Container */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-            className="lg:col-span-6 relative flex flex-col items-center justify-center w-full"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+            className="lg:col-span-7 relative flex flex-col items-center justify-center w-full"
           >
-            {/* Glassmorphic Monitor Mockup Container */}
-            <motion.div
-              style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
-              onMouseMove={handleMouseMove}
-              onMouseLeave={handleMouseLeave}
-              className="relative w-full max-w-xl p-2.5 md:p-3.5 rounded-[24px] bg-white/40 dark:bg-black/40 backdrop-blur-xl border border-white/30 dark:border-zinc-800/50 shadow-[0_30px_70px_rgba(212,166,79,0.15)] transition-all duration-200 group"
-            >
-              {/* Mockup Header/Bezel */}
-              <div className="flex items-center justify-between px-4 pb-3 border-b border-[#D4A64F]/10">
-                <div className="flex gap-1.5">
-                  <div className="w-3 h-3 rounded-full bg-[#D4A64F]/80 shadow-[0_0_8px_rgba(212,166,79,0.4)]" />
-                  <div className="w-3 h-3 rounded-full bg-[#F5D58B]/80" />
-                  <div className="w-3 h-3 rounded-full bg-zinc-300 dark:bg-zinc-700" />
-                </div>
-                <div className="text-[10px] font-accent tracking-widest text-muted-foreground/60 uppercase">
-                  Sparkle ERP Enterprise
-                </div>
-                <div className="w-12" /> {/* Spacer */}
-              </div>
+            {/* Ambient Glow behind the image */}
+            <div className="absolute -inset-4 bg-gradient-to-r from-[#D4A64F]/10 to-[#F5D58B]/10 blur-2xl opacity-70 dark:opacity-40 -z-10 pointer-events-none" />
 
-              {/* Image Frame */}
-              <div className="relative overflow-hidden rounded-[16px] border border-[#D4A64F]/20 aspect-[3/2] w-full bg-zinc-100 dark:bg-zinc-900 mt-3">
-                <Image
-                  src="/images/dashboard/Home Page Intro Image.png"
-                  alt="Loyal String ERP dashboard in a jewellery store workspace"
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 600px"
-                  className="object-cover group-hover:scale-[1.02] transition-transform duration-700 ease-out"
-                />
-                {/* Glass Reflection Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-white/10 pointer-events-none" />
-              </div>
-
-              {/* Gold Metallic Accent Bar (Monitor Chin) */}
-              <div className="absolute bottom-[-1px] inset-x-6 h-[2px] bg-gradient-to-r from-transparent via-[#D4A64F]/50 to-transparent blur-[1px]" />
-            </motion.div>
-
-            {/* Desktop Floating Feature Cards */}
-            {floatingCards.map((card, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: card.delay }}
-                className={`absolute ${card.position} z-30 hidden lg:flex items-center gap-3 p-4 rounded-2xl bg-white/85 dark:bg-zinc-900/85 backdrop-blur-xl border border-[#D4A64F]/20 shadow-[0_10px_30px_rgba(212,166,79,0.08)] hover:border-[#D4A64F]/50 hover:shadow-[0_15px_40px_rgba(212,166,79,0.15)] transition-all duration-300 group/card`}
-                style={{
-                  transformStyle: "preserve-3d",
-                  transform: "translateZ(20px)",
-                }}
-              >
-                <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-[#D4A64F]/10 border border-[#D4A64F]/20 flex items-center justify-center group-hover/card:scale-110 transition-transform duration-300">
-                  {card.icon}
-                </div>
-                <div>
-                  <h4 className="text-sm font-heading font-bold text-foreground">{card.title}</h4>
-                  <p className="text-xs text-muted-foreground">{card.desc}</p>
-                </div>
-              </motion.div>
-            ))}
-
-            {/* Mobile Feature Cards Grid */}
-            <div className="grid grid-cols-2 gap-4 mt-8 lg:hidden w-full">
-              {floatingCards.map((card, idx) => (
-                <div
-                  key={idx}
-                  className="flex items-center gap-3 p-4 rounded-2xl bg-white/60 dark:bg-zinc-900/60 backdrop-blur-md border border-[#D4A64F]/10 shadow-xs"
-                >
-                  <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-[#D4A64F]/10 border border-[#D4A64F]/20 flex items-center justify-center">
-                    {card.icon}
-                  </div>
-                  <div>
-                    <h4 className="text-xs sm:text-sm font-heading font-bold text-foreground">{card.title}</h4>
-                    <p className="text-[10px] sm:text-xs text-muted-foreground">{card.desc}</p>
-                  </div>
-                </div>
-              ))}
+            {/* Clean, Premium Image Frame (No rounded corners, increased size) */}
+            <div className="relative w-full aspect-[3/2] overflow-hidden border border-black/5 dark:border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.12)] dark:shadow-[0_30px_70px_rgba(0,0,0,0.4)] group">
+              <Image
+                src="/images/dashboard/Home Page Intro Image.png"
+                alt="Loyal String ERP dashboard in a premium jewellery store workspace"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 800px"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+              />
+              {/* Luxury glass reflection overlay */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-white/10 pointer-events-none" />
             </div>
-
           </motion.div>
         </div>
       </div>
